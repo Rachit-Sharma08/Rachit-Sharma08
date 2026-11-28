@@ -38,7 +38,7 @@
 I write about digital marketing, AI search, and the campaigns I run:
 
 <!-- devto-latest:START -->
-- 📝 **[When Not to Use AI for Marketing Copy](https://dev.to/rachitsharma08/when-not-to-use-ai-for-marketing-copy-jlb)** — Nov 23
+- 📝 **[The Accessibility Checks I Run Before a Campaign Ships](https://dev.to/rachitsharma08/the-accessibility-checks-i-run-before-a-campaign-ships-91)** — Nov 27
 <!-- devto-latest:END -->
 
 - **[dev.to](https://dev.to/rachitsharma08)** — practical marketing + AI experiments

@@ -38,7 +38,7 @@
 I write about digital marketing, AI search, and the campaigns I run:
 
 <!-- devto-latest:START -->
-- 📝 **[The Accessibility Checks I Run Before a Campaign Ships](https://dev.to/rachitsharma08/the-accessibility-checks-i-run-before-a-campaign-ships-91)** — Nov 27
+- 📝 **[The One-Page Marketing Report That Gets Read](https://dev.to/rachitsharma08/the-one-page-marketing-report-that-gets-read-3oh)** — Nov 30
 <!-- devto-latest:END -->
 
 - **[dev.to](https://dev.to/rachitsharma08)** — practical marketing + AI experiments

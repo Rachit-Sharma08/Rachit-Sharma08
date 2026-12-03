@@ -38,7 +38,7 @@
 I write about digital marketing, AI search, and the campaigns I run:
 
 <!-- devto-latest:START -->
-- 📝 **[The One-Page Marketing Report That Gets Read](https://dev.to/rachitsharma08/the-one-page-marketing-report-that-gets-read-3oh)** — Nov 30
+- 📝 **[A Review Request Flow That Doesn't Feel Awkward](https://dev.to/rachitsharma08/a-review-request-flow-that-doesnt-feel-awkward-3bla)** — Dec 3
 <!-- devto-latest:END -->
 
 - **[dev.to](https://dev.to/rachitsharma08)** — practical marketing + AI experiments

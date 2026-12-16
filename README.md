@@ -38,7 +38,7 @@
 I write about digital marketing, AI search, and the campaigns I run:
 
 <!-- devto-latest:START -->
-- 📝 **[A Review Request Flow That Doesn't Feel Awkward](https://dev.to/rachitsharma08/a-review-request-flow-that-doesnt-feel-awkward-3bla)** — Dec 3
+- 📝 **[Using AI to Group Real Customer Objections](https://dev.to/rachitsharma08/using-ai-to-group-real-customer-objections-166e)** — Dec 14
 <!-- devto-latest:END -->
 
 - **[dev.to](https://dev.to/rachitsharma08)** — practical marketing + AI experiments

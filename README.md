@@ -38,7 +38,7 @@
 I write about digital marketing, AI search, and the campaigns I run:
 
 <!-- devto-latest:START -->
-- 📝 **[Using AI to Group Real Customer Objections](https://dev.to/rachitsharma08/using-ai-to-group-real-customer-objections-166e)** — Dec 14
+- 📝 **[Digital Marketing in Kaithal: A Practical Guide for Local Businesses](https://dev.to/rachitsharma08/digital-marketing-in-kaithal-a-practical-guide-for-local-businesses-2i2f)** — Dec 19
 <!-- devto-latest:END -->
 
 - **[dev.to](https://dev.to/rachitsharma08)** — practical marketing + AI experiments

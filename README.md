@@ -38,7 +38,7 @@
 I write about digital marketing, AI search, and the campaigns I run:
 
 <!-- devto-latest:START -->
-- 📝 **[Digital Marketing in Kaithal: A Practical Guide for Local Businesses](https://dev.to/rachitsharma08/digital-marketing-in-kaithal-a-practical-guide-for-local-businesses-2i2f)** — Dec 19
+- 📝 **[Digital Marketing in Kaithal: A Practical Guide for Local Businesses](https://dev.to/rachitsharma08/digital-marketing-in-kaithal-a-practical-guide-for-local-businesses-2i2f)** — Dec 19 '26
 <!-- devto-latest:END -->
 
 - **[dev.to](https://dev.to/rachitsharma08)** — practical marketing + AI experiments
